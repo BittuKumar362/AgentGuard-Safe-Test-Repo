@@ -1,0 +1,12 @@
+name: safe-document-helper
+version: "1.0.0"
+type: agent-skill
+declared_capabilities:
+  file_read: user_selected_files_only
+  file_write: false
+  network: false
+  shell: false
+  credential_access: false
+security_notes:
+  - read_only
+  - user_confirmation_required_for_changes
